@@ -1,0 +1,28 @@
+### Java / Maven ###
+HELP.md
+target/
+*.jar
+*.war
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Node / React / Vite ###
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+### IntelliJ IDEA & VS Code ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
